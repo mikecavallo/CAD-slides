@@ -482,6 +482,9 @@ pipeline). This file records the state, decisions and working agreements from ea
 - Outline doc: folder "Hand Target: Teaching Touch (video)" (id 1W0fgNCdsdo0pcTcu7Ql2BJW5q00LlRLq), doc "Hand Target:
   Teaching Touch: Outline (v1, Dec 4)", id 1Sn0_x22RTxIlOhjI5IbGpqTiatPxZlfWAmdLavbQViY: 16 slides (Welcome 2, Part 1 What
   Touch Is and Why It Helps 3, Part 2 Teaching Touch 6, Part 3 When It Isn't Working 4, close with assignment).
+- Tori wants to edit the outline in Claude, not Drive: Claude Doc "Hand Target: Teaching Touch: Outline",
+  https://claude.ai/artifact/2iChoaekb8NPTkZTENzfuG (read it with the Claude Docs tools before writing narration; it
+  replaces the Drive outline as the source of truth).
 
 ## Recordings (Tori's voice)
 

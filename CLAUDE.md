@@ -464,6 +464,11 @@ pipeline). This file records the state, decisions and working agreements from ea
 - Final (Nov 26, Tori approved draft 7): sent the full 1080p master (out/Management-Everyday-Manners.mp4, 47 MB), the
   script as .docx (pandoc from the draft 7 markdown) and a 1920x1080 thumbnail of the title slide (frame at 6 s). GoHighLevel
   section files not made yet.
+- Course card (Dec 3, Tori asked, styled like the Dog Behavior Program card on GoHighLevel: dark charcoal, big condensed
+  stacked title, small CALLING ALL DOGS kicker, white logo + TORI GANINO): out/Everyday-Manners-course-card.jpg (1920x1080).
+  Source tools/course_card/card.html (Oswald from @fontsource, tori_cut.png = trainer_headshot.jpg with the background
+  removed by rembg isnet-general-use); render it with Playwright at 1280x720, deviceScaleFactor 1.5. Tori: don't reuse the
+  Tori-with-golden photo from the Dog Behavior Program card on other course cards.
 
 ## Recordings (Tori's voice)
 

@@ -473,6 +473,16 @@ pipeline). This file records the state, decisions and working agreements from ea
   removed by rembg isnet-general-use); render it with Playwright at 1280x720, deviceScaleFactor 1.5. Tori: don't reuse the
   Tori-with-golden photo from the Dog Behavior Program card on other course cards.
 
+## Hand Target: Teaching Touch (general section; outline stage)
+
+- Tori (Dec 4): a section teaching the touch cue (dog bumps nose to a person's open palm). It's ONE general section used in
+  both Everyday Manners and Understanding Dog Behavior, so no course-specific framing. Treats are NEVER in the target hand;
+  marker = the marker for food to the mouth (Markers and Mechanics), treat delivered by the other hand. Tori has videos
+  (ask which go where). Tori asked for the OUTLINE ONLY first: no slide text, no narration, no slides until she approves.
+- Outline doc: folder "Hand Target: Teaching Touch (video)" (id 1W0fgNCdsdo0pcTcu7Ql2BJW5q00LlRLq), doc "Hand Target:
+  Teaching Touch: Outline (v1, Dec 4)", id 1Sn0_x22RTxIlOhjI5IbGpqTiatPxZlfWAmdLavbQViY: 16 slides (Welcome 2, Part 1 What
+  Touch Is and Why It Helps 3, Part 2 Teaching Touch 6, Part 3 When It Isn't Working 4, close with assignment).
+
 ## Recordings (Tori's voice)
 
 - One file per slide, named by scene id: `Ch01s05.m4a` (case does not matter). A slide in pieces:

@@ -465,7 +465,9 @@ pipeline). This file records the state, decisions and working agreements from ea
   script as .docx (pandoc from the draft 7 markdown) and a 1920x1080 thumbnail of the title slide (frame at 6 s). GoHighLevel
   section files not made yet.
 - Course card (Dec 3, Tori asked, styled like the Dog Behavior Program card on GoHighLevel: dark charcoal, big condensed
-  stacked title, small CALLING ALL DOGS kicker, white logo + TORI GANINO): out/Everyday-Manners-course-card.jpg (1920x1080).
+  stacked title, small CALLING ALL DOGS kicker, white logo + TORI GANINO + green BS, CDBC, CPDT-KA): out/Everyday-Manners-course-card.jpg
+  (1920x1080). Tori: keep the title and her photo modest in size (title 104 px, photo 520 px tall at 1280x720); always
+  put her credentials after her name.
   Source tools/course_card/card.html (Oswald from @fontsource, tori_cut.png = trainer_headshot.jpg with the background
   removed by rembg isnet-general-use); render it with Playwright at 1280x720, deviceScaleFactor 1.5. Tori: don't reuse the
   Tori-with-golden photo from the Dog Behavior Program card on other course cards.

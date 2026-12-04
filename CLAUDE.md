@@ -488,6 +488,8 @@ pipeline). This file records the state, decisions and working agreements from ea
 - Narration script draft 1 (Dec 4, all Claude-written from Tori's edited outline: 17 slides, video spots marked in italics, no
   on-screen text yet): Claude Doc "Hand Target: Teaching Touch: Narration Script (draft 1)",
   https://claude.ai/artifact/PQiL1LxxH3VzbWPe8mTbWR (Tori edits it there; it is the script source of truth).
+  Draft 2 (same doc, retitled): professional tone pass; NO "I'm Tori with Calling All Dogs" intro, because sections inside a
+  program don't repeat it (slide 1 opens "In this section, we'll teach your dog a hand target...").
 
 ## Recordings (Tori's voice)
 

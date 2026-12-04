@@ -485,6 +485,9 @@ pipeline). This file records the state, decisions and working agreements from ea
 - Tori wants to edit the outline in Claude, not Drive: Claude Doc "Hand Target: Teaching Touch: Outline",
   https://claude.ai/artifact/2iChoaekb8NPTkZTENzfuG (read it with the Claude Docs tools before writing narration; it
   replaces the Drive outline as the source of truth).
+- Narration script draft 1 (Dec 4, all Claude-written from Tori's edited outline: 17 slides, video spots marked in italics, no
+  on-screen text yet): Claude Doc "Hand Target: Teaching Touch: Narration Script (draft 1)",
+  https://claude.ai/artifact/PQiL1LxxH3VzbWPe8mTbWR (Tori edits it there; it is the script source of truth).
 
 ## Recordings (Tori's voice)
 

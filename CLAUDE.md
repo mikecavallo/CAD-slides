@@ -503,7 +503,8 @@ pipeline). This file records the state, decisions and working agreements from ea
   s12 (new, advanced) touch only on the word, not the hand BCNC0XAKZC#IuEPFGn0Ut0v; s13 send to touch the wall
   DXABPQTS4R#vHlLJ5LJL4N0; s15 hand transfer, owner's hand over the other person's F5RJ2JBHSG#jMofMrGkZrRg; s16 sending to
   a person with problem solving XG3480NE4R#i3XlHuWH3ucJ; s17 doggy daycare 1DP0YZN2FW#Mcht7P5qD2Nn (all
-  https://drive.proton.me/urls/<id>). Sustained touch (s11) has no video yet.
+  https://drive.proton.me/urls/<id>); s11 sustained touch: quick duration clip APVJ5819CG#XjjbYg17aZQW, then Fisher holding
+  while the hand moves 365YPDM8BR#j75LxuPsnJNy (he licks or fails twice in a row, the next rep is made easier, he succeeds).
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

@@ -496,7 +496,8 @@ pipeline). This file records the state, decisions and working agreements from ea
 - Clips: Tori shares videos as Proton Drive links (client-side encrypted; curl can't fetch them). Download with Playwright
   (scratchpad proton3.js pattern: context serviceWorkers 'block', click Download, then the Download menu item, save the
   download event). "Touch with Jeter.mp4" (77 s) in clips/src/touch/ (gitignored): Step 1 reps = 0:00 to 0:19.2 (six
-  touches), what you might see = 1:03.5 to end (Jeter lies down, hand turned, then touches). Cuts in out/touch/.
+  touches; Jeter grabs for a treat he thinks is in the target hand, and Tori still marks it: the script says so on Slide 5).
+  Tori REJECTED the second cut (1:03.5 to end, Jeter lying down): Slide 6 has no video. Cuts in out/touch/.
 
 ## Recordings (Tori's voice)
 

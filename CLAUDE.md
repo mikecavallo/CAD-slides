@@ -490,6 +490,13 @@ pipeline). This file records the state, decisions and working agreements from ea
   https://claude.ai/artifact/PQiL1LxxH3VzbWPe8mTbWR (Tori edits it there; it is the script source of truth).
   Draft 2 (same doc, retitled): professional tone pass; NO "I'm Tori with Calling All Dogs" intro, because sections inside a
   program don't repeat it (slide 1 opens "In this section, we'll teach your dog a hand target...").
+  Tori later restructured it (Dec 4): Part 3 = Sending Your Dog to Touch Someone Else (helper side by side, then space,
+  then real greetings); the When It Isn't Working part is gone (folded into Step 1: Slide 5 how, Slide 6 what you might
+  see); distance comes BEFORE the cue; 18 slides.
+- Clips: Tori shares videos as Proton Drive links (client-side encrypted; curl can't fetch them). Download with Playwright
+  (scratchpad proton3.js pattern: context serviceWorkers 'block', click Download, then the Download menu item, save the
+  download event). "Touch with Jeter.mp4" (77 s) in clips/src/touch/ (gitignored): Step 1 reps = 0:00 to 0:19.2 (six
+  touches), what you might see = 1:03.5 to end (Jeter lies down, hand turned, then touches). Cuts in out/touch/.
 
 ## Recordings (Tori's voice)
 

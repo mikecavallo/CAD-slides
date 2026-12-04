@@ -498,6 +498,15 @@ pipeline). This file records the state, decisions and working agreements from ea
   download event). "Touch with Jeter.mp4" (77 s) in clips/src/touch/ (gitignored): Step 1 reps = 0:00 to 0:19.2 (six
   touches; Jeter grabs for a treat he thinks is in the target hand, and Tori still marks it: the script says so on Slide 5).
   Tori REJECTED the second cut (1:03.5 to end, Jeter lying down): Slide 6 has no video. Cuts in out/touch/.
+- More clips (Dec 4, Proton links, NOT downloaded yet; Tori said don't edit them, use them whole; links also sit in the doc):
+  s09 more than one touch 9YWAH9521C#MA24R79hs5KY; s10 back to your side after pulling on a walk PX9HXZX00M#Lxn9GOrjaL0c;
+  s12 (new, advanced) touch only on the word, not the hand BCNC0XAKZC#IuEPFGn0Ut0v; s13 send to touch the wall
+  DXABPQTS4R#vHlLJ5LJL4N0; s15 hand transfer, owner's hand over the other person's F5RJ2JBHSG#jMofMrGkZrRg; s16 sending to
+  a person with problem solving XG3480NE4R#i3XlHuWH3ucJ; s17 doggy daycare 1DP0YZN2FW#Mcht7P5qD2Nn (all
+  https://drive.proton.me/urls/<id>). Sustained touch (s11) has no video yet.
+- Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
+  hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
+  easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.
 
 ## Recordings (Tori's voice)
 

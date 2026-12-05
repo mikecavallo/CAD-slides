@@ -66,7 +66,7 @@
     {
      "id": "th01s01",
      "heading": "What touch is",
-     "visual_concept": "",
+     "visual_concept": "Definition, then four small muted clips side by side, each appearing as its use is named.",
      "assets": [],
      "beats": [
       {
@@ -98,6 +98,68 @@
        "say": "And it makes a great recall game.",
        "show": "",
        "onscreen": "A recall game"
+      }
+     ],
+     "tiles": [
+      {
+       "file": "th_tile_walk.mp4",
+       "poster": "th_tile_walk.jpg",
+       "label": "Guide them, or help with positions",
+       "beat": 2,
+       "from": 0,
+       "box": [
+        100,
+        560,
+        407,
+        229
+       ],
+       "crop": [
+        656,
+        0,
+        608,
+        1080
+       ]
+      },
+      {
+       "file": "th_tile_wall.mp4",
+       "poster": "th_tile_wall.jpg",
+       "label": "A foundation for tricks",
+       "beat": 3,
+       "from": 0,
+       "box": [
+        537,
+        560,
+        407,
+        229
+       ]
+      },
+      {
+       "file": "th_tile_daycare.mp4",
+       "poster": "th_tile_daycare.jpg",
+       "label": "Greet people instead of jumping",
+       "beat": 4,
+       "from": 2,
+       "box": [
+        974,
+        560,
+        407,
+        229
+       ],
+       "to": 14
+      },
+      {
+       "file": "th_tile_person.mp4",
+       "poster": "th_tile_person.jpg",
+       "label": "A great recall game",
+       "beat": 5,
+       "from": 3,
+       "box": [
+        1411,
+        560,
+        407,
+        229
+       ],
+       "to": 15
       }
      ]
     }

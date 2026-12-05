@@ -514,6 +514,10 @@ pipeline). This file records the state, decisions and working agreements from ea
   with `--silent`. Clips copied to clips/<scene id>.mp4 from clips/src/touch (re-download from Proton in a new container).
   Slide 4 (Before you start) was deleted by Tori in the doc; Slide 2 line 3 now "Finally, we'll send your dog to touch
   someone else's hand." (Claude changed it in the doc: the old "common challenges" part no longer exists).
+- Draft 2 (Dec 5): th01s01 "What touch is" now plays four small muted clips side by side as each use is named (Tori asked,
+  "like the positive reinforcement presentation", which is not in this repo): lesson scene `"tiles"` (file in clips/, box,
+  poster, label, beat, from/to, crop), read by timing.py (tiles_info) and overlaid by assemble.py like in-frame clips.
+  Tiles: walk (guide/positions), wall (tricks), daycare 2..14 s (greet people), person 3..15 s (recall game).
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

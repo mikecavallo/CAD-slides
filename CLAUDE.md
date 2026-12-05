@@ -505,6 +505,15 @@ pipeline). This file records the state, decisions and working agreements from ea
   a person with problem solving XG3480NE4R#i3XlHuWH3ucJ; s17 doggy daycare 1DP0YZN2FW#Mcht7P5qD2Nn (all
   https://drive.proton.me/urls/<id>); s11 sustained touch: quick duration clip APVJ5819CG#XjjbYg17aZQW, then Fisher holding
   while the hand moves 365YPDM8BR#j75LxuPsnJNy (he licks or fails twice in a row, the next rep is made easier, he succeeds).
+- Draft 1 build (Dec 5, NO voice, Tori asked): lesson `script/lesson-touch.json` (`LESSON=lesson-touch.json`), series
+  "Hand Target: Teaching Touch", cinematic, footerTab false, ids `th`: th00 (intro, plan with three Part cards), th01s01,
+  th02s01..s09 (+ th02s07b: holding the touch has two clips, so two slides), th03s01..s05 (s05 = key points + logo close).
+  Scene code `video/scenes/th.js` (clipSlide = rows at left + Tori's clip in the frame, played after the narration with its
+  own sound; stillSlide = rows + a still from her clips). Vertical clips (cue, multi, walk) sit in a tall frame
+  [1380,250,405,720]; walk is pillarboxed 16:9, crop [656,0,608,1080]. Timing is `--mode estimate` (150 wpm), assembled
+  with `--silent`. Clips copied to clips/<scene id>.mp4 from clips/src/touch (re-download from Proton in a new container).
+  Slide 4 (Before you start) was deleted by Tori in the doc; Slide 2 line 3 now "Finally, we'll send your dog to touch
+  someone else's hand." (Claude changed it in the doc: the old "common challenges" part no longer exists).
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

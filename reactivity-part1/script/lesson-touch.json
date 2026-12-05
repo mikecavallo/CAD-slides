@@ -1,0 +1,643 @@
+{
+ "title": "Hand Target: Teaching Touch",
+ "series": {
+  "title": "Hand Target: Teaching Touch",
+  "titleLines": [
+   "Hand Target:",
+   "Teaching Touch"
+  ],
+  "motion": "cinematic",
+  "footerTab": false
+ },
+ "notes": "General section (used in Everyday Manners and Understanding Dog Behavior). Script source of truth: Claude Doc https://claude.ai/artifact/PQiL1LxxH3VzbWPe8mTbWR. Build with LESSON=lesson-touch.json.",
+ "tail": 4.0,
+ "chapters": [
+  {
+   "id": "th00",
+   "num": 0,
+   "title": "Welcome",
+   "slide_refs": [],
+   "scenes": [
+    {
+     "id": "th00intro",
+     "heading": "Hand Target: Teaching Touch",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "In this section, we'll teach your dog a behavior we call touch.",
+       "show": "",
+       "onscreen": "Hand Target: Teaching Touch"
+      }
+     ]
+    },
+    {
+     "id": "th00plan",
+     "heading": "Where we're headed",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "We'll start with what touch is, and why it's so useful in everyday life.",
+       "show": "",
+       "onscreen": "What touch is"
+      },
+      {
+       "say": "Next, we'll teach it step by step.",
+       "show": "",
+       "onscreen": "Teaching it step by step"
+      },
+      {
+       "say": "Finally, we'll send your dog to touch someone else's hand.",
+       "show": "",
+       "onscreen": "Touching someone else's hand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "th01",
+   "num": 1,
+   "kicker": "Part",
+   "title": "What Touch Is and Why It Helps",
+   "slide_refs": [],
+   "scenes": [
+    {
+     "id": "th01s01",
+     "heading": "What touch is",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Touch is simple. Your dog bumps their nose to your open palm. Most dogs learn it quickly, and it easily becomes a fun game.",
+       "show": "",
+       "onscreen": "A nose bump to your open palm"
+      },
+      {
+       "say": "You can use touch for a variety of reasons. Here are just a few.",
+       "show": "",
+       "onscreen": "Just a few uses"
+      },
+      {
+       "say": "It can guide your dog from one spot to another, or help them get into a certain position.",
+       "show": "",
+       "onscreen": "Guide them, help with positions"
+      },
+      {
+       "say": "It's a foundation for tricks.",
+       "show": "",
+       "onscreen": "A foundation for tricks"
+      },
+      {
+       "say": "It gives your dog a way to interact with people, instead of jumping on them.",
+       "show": "",
+       "onscreen": "Interact with people, not jump"
+      },
+      {
+       "say": "And it makes a great recall game.",
+       "show": "",
+       "onscreen": "A recall game"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "th02",
+   "num": 2,
+   "kicker": "Part",
+   "title": "Teaching Touch",
+   "slide_refs": [],
+   "scenes": [
+    {
+     "id": "th02s01",
+     "heading": "Step 1: Present your hand",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Present your hand with your palm flat and facing your dog, a few inches from their nose.",
+       "show": "",
+       "onscreen": "Palm flat, a few inches away"
+      },
+      {
+       "say": "Hold your hand still, and let your dog come to it. If you move your hand toward your dog's nose, you're touching your dog, rather than your dog touching you.",
+       "show": "",
+       "onscreen": "Hold still; your dog comes to you"
+      },
+      {
+       "say": "Then follow these steps. Mark the moment your dog's nose connects with your hand. Not as they pull away, but at the instant of contact.",
+       "show": "",
+       "onscreen": "Mark the instant of contact"
+      },
+      {
+       "say": "Take your target hand away. Deliver the treat to your dog's mouth with your other hand. Then present your hand again for the next repetition.",
+       "show": "",
+       "onscreen": "Hand away, treat from the other hand"
+      },
+      {
+       "say": "Keep your hand out only briefly. If your dog doesn't touch it within a few seconds, take it away and present it again.",
+       "show": "",
+       "onscreen": "Briefly, then reset"
+      },
+      {
+       "say": "In the beginning, your dog may try to grab a treat they think is in your target hand. You'll see Jeter do that in this video. That's completely normal, and we still mark it.",
+       "show": "",
+       "onscreen": "Grabbing for a treat is normal"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_jeter.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th02s02",
+     "heading": "Step 1: What you might see",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "If your dog doesn't touch your hand, make it easier. Present it a little closer, and mark for any interaction, even if it is just a sniff.",
+       "show": "",
+       "onscreen": "No touch? Closer, mark any interaction"
+      },
+      {
+       "say": "If your dog paws at your hand, seems confused, or isn't interacting with it, try changing how your hand faces them. For example, if your fingertips are pointing down, turn your hand so they point to the side.",
+       "show": "",
+       "onscreen": "Pawing or confused? Turn your hand"
+      },
+      {
+       "say": "If your dog licks or nibbles your hand, mark earlier, on the first light contact, before the licking begins.",
+       "show": "",
+       "onscreen": "Licking? Mark earlier"
+      },
+      {
+       "say": "Continue practicing these steps until your dog touches your hand immediately, every time you present it.",
+       "show": "",
+       "onscreen": "Until it's immediate"
+      }
+     ]
+    },
+    {
+     "id": "th02s03",
+     "heading": "Step 2: Add a little distance",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Before we add the cue, we'll add a little distance.",
+       "show": "",
+       "onscreen": "Distance before the cue"
+      },
+      {
+       "say": "Present your hand slightly farther away, so your dog has to take a step or two to reach it.",
+       "show": "",
+       "onscreen": "A step or two away"
+      },
+      {
+       "say": "Increase the distance gradually. If your dog hesitates, move a little closer again for a few repetitions.",
+       "show": "",
+       "onscreen": "Hesitates? Closer again"
+      }
+     ]
+    },
+    {
+     "id": "th02s04",
+     "heading": "Step 3: Add the cue",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Once your dog is responding reliably, add the verbal cue. Say \"Touch\". Then pause and present your hand.",
+       "show": "",
+       "onscreen": "Say “Touch”, pause, then your hand"
+      },
+      {
+       "say": "The verbal cue and your hand movement are two separate actions.",
+       "show": "",
+       "onscreen": "Two separate actions"
+      },
+      {
+       "say": "The word always comes first, followed by the hand. Over time, your dog will learn what the word means.",
+       "show": "",
+       "onscreen": "The word comes first"
+      }
+     ],
+     "clip": {
+      "box": [
+       1380,
+       250,
+       405,
+       720
+      ],
+      "poster": "th_post_cue.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th02s05",
+     "heading": "More than one touch",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Once your dog is fluent, begin asking for more than one touch before the treat.",
+       "show": "",
+       "onscreen": "More than one touch"
+      },
+      {
+       "say": "Ask for a touch, but don't mark it. You can praise. Present your hand again, then mark and treat the second touch.",
+       "show": "",
+       "onscreen": "Praise, then mark the second"
+      },
+      {
+       "say": "Increase the number gradually, and keep it varied. Sometimes one touch, sometimes two or three.",
+       "show": "",
+       "onscreen": "Keep it varied"
+      }
+     ],
+     "clip": {
+      "box": [
+       1380,
+       250,
+       405,
+       720
+      ],
+      "poster": "th_post_multi.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th02s06",
+     "heading": "Using it in real life",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Now you can begin using touch in everyday situations.",
+       "show": "",
+       "onscreen": "Everyday situations"
+      },
+      {
+       "say": "Use it to call your dog to you, to guide them through a doorway, or to give them an alternative to jumping when guests arrive.",
+       "show": "",
+       "onscreen": "Come, doorways, guests"
+      },
+      {
+       "say": "And if your dog pulls ahead on a walk, cue touch to bring them back to your side.",
+       "show": "",
+       "onscreen": "Back to your side on walks"
+      }
+     ],
+     "clip": {
+      "box": [
+       1380,
+       250,
+       405,
+       720
+      ],
+      "poster": "th_post_walk.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0,
+      "crop": [
+       656,
+       0,
+       608,
+       1080
+      ]
+     }
+    },
+    {
+     "id": "th02s07",
+     "heading": "Holding the touch",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Holding the touch is an intermediate concept that you might not need. But I will quickly cover it.",
+       "show": "",
+       "onscreen": "Intermediate: optional"
+      },
+      {
+       "say": "Wait a fraction of a second longer before you mark, so your dog's nose stays in contact briefly.",
+       "show": "",
+       "onscreen": "Wait a little longer to mark"
+      },
+      {
+       "say": "Increase the duration gradually, in small steps.",
+       "show": "",
+       "onscreen": "Build duration slowly"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_duration.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th02s07b",
+     "heading": "Holding the touch",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "As your dog gets better at it, you can move your hand slightly while they keep their nose on it.",
+       "show": "",
+       "onscreen": "Move your hand slightly"
+      },
+      {
+       "say": "In this video, Fisher holds his nose on my hand while I move it slightly. When he licks my hand, or doesn't hold the touch twice in a row, I make the next repetition easier, and you'll see him do it successfully.",
+       "show": "",
+       "onscreen": "Two misses? Make it easier"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_fisher.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th02s08",
+     "heading": "Responding to the word alone",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "This next step is more advanced. You can teach your dog to touch only when they hear the cue, not just when they see your hand.",
+       "show": "",
+       "onscreen": "Advanced: the word, not the hand"
+      },
+      {
+       "say": "To practice, present your hand as if you're asking for a touch, but cue a different behavior your dog already knows, like sit.",
+       "show": "",
+       "onscreen": "Hand out, cue “Sit”"
+      },
+      {
+       "say": "If your dog sits, mark and treat. If they touch your hand instead, don't mark. Simply reset, and try again.",
+       "show": "",
+       "onscreen": "Sits: mark. Touches: reset"
+      },
+      {
+       "say": "Mix these in with regular touch repetitions, so your dog has to listen for the word.",
+       "show": "",
+       "onscreen": "Mix them in"
+      },
+      {
+       "say": "Over time, your dog learns that the word, not the hand, tells them what to do.",
+       "show": "",
+       "onscreen": "The word tells them"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_word.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th02s09",
+     "heading": "Touching an object",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Touch isn't limited to your hand. Your dog can also learn to target an object, like a sticky note on a wall, and you can send them to touch it from a distance.",
+       "show": "",
+       "onscreen": "A sticky note on a wall"
+      },
+      {
+       "say": "This is a building block for other useful skills, like teaching your dog to close a door.",
+       "show": "",
+       "onscreen": "Building block: closing a door"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_wall.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "th03",
+   "num": 3,
+   "kicker": "Part",
+   "title": "Sending Your Dog to Touch Someone Else",
+   "slide_refs": [],
+   "scenes": [
+    {
+     "id": "th03s01",
+     "heading": "Touch to say hello",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Once your dog knows touch well, you can send them to touch another person's hand.",
+       "show": "",
+       "onscreen": "Touch someone else's hand"
+      },
+      {
+       "say": "This turns greetings into a game. Your dog goes to touch the person's hand, then comes back to you for a treat. Four paws stay on the floor, and the greeting stays brief.",
+       "show": "",
+       "onscreen": "Touch, then back to you"
+      },
+      {
+       "say": "We keep the greeting brief on purpose. When someone first arrives, the longer your dog stays next to them, the more excited they become, and the more likely they are to jump.",
+       "show": "",
+       "onscreen": "Brief on purpose"
+      },
+      {
+       "say": "One important rule: the person your dog greets never gives the treat. Your dog already finds that person exciting, and a treat only adds to the excitement. We want your dog to learn that the polite greeting and coming back to you is what pays off.",
+       "show": "",
+       "onscreen": "The person never gives the treat"
+      }
+     ]
+    },
+    {
+     "id": "th03s02",
+     "heading": "Step 1: Start close",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Start by warming up with a few easy touches to your own hand.",
+       "show": "",
+       "onscreen": "Warm up with your hand"
+      },
+      {
+       "say": "Then stand right next to the other person. Have them present their hand, and cue touch. To help your dog understand, you can place your hand over theirs, so your dog touches both hands together.",
+       "show": "",
+       "onscreen": "Your hand over theirs"
+      },
+      {
+       "say": "When your dog touches, mark. Then walk away from the person together, and give your dog the treat once you're away from them.",
+       "show": "",
+       "onscreen": "Mark, walk away, then treat"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_overlap.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th03s03",
+     "heading": "Step 2: Add some distance",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Next, start adding a little distance between you and the other person.",
+       "show": "",
+       "onscreen": "A little distance"
+      },
+      {
+       "say": "Cue touch, and mark when your dog touches the person's hand. Then have your dog return to you for the treat.",
+       "show": "",
+       "onscreen": "Return to you for the treat"
+      },
+      {
+       "say": "It can help if the person doesn't hold their hand out the whole time, so they wait until you cue touch, then present it. A hand that appears on cue is a much clearer signal for your dog than one that's out the entire time.",
+       "show": "",
+       "onscreen": "Their hand appears on cue"
+      },
+      {
+       "say": "Every dog is different, so find what works best for yours. You'll see a lot of problem solving in this video.",
+       "show": "",
+       "onscreen": "Every dog is different"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_person.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th03s04",
+     "heading": "Step 3: Real greetings",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Once your dog understands the game, you can practice with real greetings.",
+       "show": "",
+       "onscreen": "Real greetings"
+      },
+      {
+       "say": "Here is a video of a dog practicing the send to touch game at daycare. It is a great way to interact with the person and encourage the dog back to you before they build up too much excitement and jump.",
+       "show": "",
+       "onscreen": "Back to you before the excitement builds"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_daycare.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th03s05",
+     "heading": "Key points and your assignment",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "To review: touch is a nose bump to your open palm.",
+       "show": "",
+       "onscreen": "A nose bump to your open palm"
+      },
+      {
+       "say": "Mark the moment your dog's nose makes contact, then deliver the treat to their mouth.",
+       "show": "",
+       "onscreen": "Mark contact, treat to the mouth"
+      },
+      {
+       "say": "For your assignment, practice just a few repetitions at a time, in a quiet area.",
+       "show": "",
+       "onscreen": "A few reps at a time, somewhere quiet"
+      },
+      {
+       "say": "Once your dog is touching your hand immediately, add a little distance. Then, when that's going well, add the cue.",
+       "show": "",
+       "onscreen": "Then distance, then the cue"
+      },
+      {
+       "say": "With consistent practice, touch will become one of the most useful skills your dog knows.",
+       "show": "",
+       "onscreen": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

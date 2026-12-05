@@ -535,6 +535,9 @@ pipeline). This file records the state, decisions and working agreements from ea
   person, Jeter, overlap, duration; transcripts in scratchpad only) -> `tools/clip_captions.py SRC WORDS.json OUT [--crop]`
   burns them into clips/<scene id>.mp4 (Montserrat, dark band). "[click]" only where Whisper heard the clicker
   (fisherhold); automatic click detection was unreliable, so other clips show speech only.
+- Tori (Dec 5): from the next touch version on, ALSO publish each draft as an online page she can watch in Artifacts
+  (web_parts.py + web_page.py into out/web/touch/, --kicker "Training section"; republish the same path to keep one URL).
+  Draft 5 was sent in chat only.
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

@@ -537,7 +537,8 @@ pipeline). This file records the state, decisions and working agreements from ea
   (fisherhold); automatic click detection was unreliable, so other clips show speech only.
 - Tori (Dec 5): from the next touch version on, ALSO publish each draft as an online page she can watch in Artifacts
   (web_parts.py + web_page.py into out/web/touch/, --kicker "Training section"; republish the same path to keep one URL).
-  Draft 5 was sent in chat only.
+  Draft 5 was sent in chat only. Online page: https://claude.ai/artifact/JdDmqKdQujw2sGBEuYTmqR (out/web/touch/; publish without
+  the .vtt files; fix the chips by hand: "3 parts", "17 slides", "Draft N").
 - Draft 6 (Dec 5): captions REMOVED from the clips (Tori: get rid of them; clips/<id>.mp4 are plain copies of clips/src/touch
   again; tools/clip_captions.py stays for later). th01s01 tiles 500 x 281 at x 750 / 1320, number badges sit LEFT of each
   frame so the playing clips never cover them. "Step by step" stays unhyphenated (adverb, not before a noun).

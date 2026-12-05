@@ -51,12 +51,34 @@ def clip_info(sc, beats=()):
     return info
 
 
+def tiles_info(sc, beats):
+    """Small muted clips side by side on one slide ("tiles" in the lesson): each appears when its beat starts and plays in
+    its box; the file is clips/<file>, trimmed by from / to. A tile whose file is missing shows only its poster."""
+    out = []
+    for t in sc.get("tiles", []):
+        b = t.get("beat", 0)
+        at = beats[b]["t"] + t.get("delay", 0.2) if b < len(beats) else 1.0
+        info = {k: t[k] for k in ("box", "poster", "label", "crop") if k in t}
+        info["at"] = round(at, 3)
+        f = ROOT / "clips" / t["file"]
+        if f.exists():
+            a = t.get("from", 0.0)
+            e = t.get("to") or media_dur(f)
+            info.update({"file": str(f.relative_to(ROOT)), "from": a, "len": round(max(0.1, e - a), 3)})
+        out.append(info)
+    return out
+
+
 def scene_seg(ch, sc, start, dur, beats, audio):
     seg = {
         "id": sc["id"], "kind": "scene", "chapter": ch["id"], "chapterNum": ch.get("num", chapter_num(ch["id"])),
         "chapterTitle": ch["title"], "heading": sc.get("heading", ""), "start": start, "dur": frames(dur),
         "beats": beats, "audio": audio,
     }
+    tiles = tiles_info(sc, beats)
+    if tiles:
+        seg["tiles"] = tiles
+        seg["dur"] = frames(max(seg["dur"], max(t["at"] for t in tiles) + 4.0))
     clip = clip_info(sc, beats)
     if clip:
         seg["clip"] = clip

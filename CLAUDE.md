@@ -385,6 +385,160 @@ pipeline). This file records the state, decisions and working agreements from ea
   slide and the narration script as files in chat, numbered (`Management-The-Basics-...-draftN`). The Drive folder
   "Management: The Basics (video)" (id 10Fqf8KJHhF_Jcwan0sm65bz_VUbiucOV) holds the narration doc.
 
+## Management: Everyday Manners (Foundations course video for puppy and obedience owners; Tori's cloned voice)
+
+- Tori's brief (Nov 24): a management video for general puppies and obedience, NOT reactivity: owners must not let their dog
+  practice unwanted behaviors (door greetings, food and meals, jumping for things in hands, pulling on walks, barking at
+  people); why management matters (practice makes perfect, neural pathways). No triggers, thresholds or reactivity framing.
+  Branch `claude/management-puppy-obedience` (from claude/management-part-1). Course label "Foundations course" (Tori puts
+  it in the right course in GoHighLevel).
+- Lesson `script/lesson-everyday.json` (`LESSON=lesson-everyday.json`), series "Management: Everyday Manners" (title lines
+  "Management:" / "Everyday Manners"), cinematic, footerTab false, ids prefixed `em`. `em00` Welcome (intro, plan: What
+  you'll learn + Why it matters), `em01` Why Management Matters (s01 practice makes perfect, s02 building pathways: brain
+  picture + path in the woods, s03 management and training, s04 the foundation: Tori's house, floors = new behaviors, a crack
+  per rehearsal, s05 everyone follows the plan), `em02` Everyday Situations (s01 door, s02 mealtime, s03 jumping for things
+  in hands, s04 pulling on walks, s05 barking at people), `em03` Putting It Together (s01 "Just this once", s02 close + logo).
+- Scene code: `video/scenes/em_kit.js` (`window.EM`: situation slide layout with What they practice (red) / Manage it /
+  Teach instead (green) sections, picture whole at right or a dashed "Picture coming" placeholder), `ema.js` to `emc.js`.
+  render.mjs `usesC1.em = ['c1','c2','tm','mg']`.
+- Tori's answers (Nov 24): title OK; Foundations course; outline OK; pulling: say "harness" but NOT front clip; a head halter
+  is fine as long as the dog is properly conditioned to it; mealtime covers all of it (counter surfing, mugging, guarding,
+  jumping, making meals); stand-alone, BUT it must have the cracked house (new behaviors fall apart if the dog practices
+  what we don't want); barking at people: they may really want the person to come closer; mention the ABCs course.
+- Pictures: door = abc_greet_c.jpg (golden jumping on a guest), barking = abc_greet_b.jpg (golden barking at a man through
+  the window), both 610 px wide. Waiting on Tori for mealtime, jumping for something in a hand, pulling on the leash
+  (placeholders until then) and optionally a puppy photo.
+- Script doc (source of truth): folder "Management: Everyday Manners (video)" (id 1JffrSV2dqHscYZnp3IUshtClkBvz86ir), doc
+  "Management: Everyday Manners: Narration Script (draft 1, Nov 24)", id 1uz-1Uu1LLhF6cb01FREFuCOwPIt7YpLqY6yfrgTzLGw.
+  All narration is Claude's. Script files for chat: scratchpad script_out.py pattern (build/everyday_script_dN.html for
+  the doc, build/Management-Everyday-Manners-script-draftN.md for chat).
+- Draft 1 (Nov 24): 6:49, sent in chat (CRF 26 copy, storyboard, script). Online preview:
+  https://claude.ai/artifact/17PQ1RYbnb42P4x65qoLTE (`out/web/everyday/`; web_page.py --kicker "Foundations course"; publish
+  without the .vtt files, captions are inlined in the page). Draft PR #12 (base claude/management-part-1).
+- Round 2 (Nov 25, Tori's draft 1 notes, applied as draft 2, 8:20): don't list the behaviors that get their own management
+  example later (em01s01 no longer lists jumping/counter/pulling; em01s03 lost the gate/leash/crate tools beat); s02 says
+  "the neural pathway in the brain gets stronger", "The paths used most often become their habits", "help them DEVELOP a new
+  one" (never "walk a new one"). NEW em02s00 "Teach what you want instead" opens Part 2: a clear picture of what you want,
+  not just what you don't; just "no" isn't fair, other options we prefer; practice in many places and situations. Every
+  Teach instead block gives EXAMPLES ("For example: ..."), never the only answer. Door: the greeting ritual loop (Jumps,
+  Asked to sit, Sits, Gets attention, round again); manage so the jump never joins the ritual. NEW em02s01v plays Tori's
+  dachshund clip (R+ Drive folder 11XwpH538JsWoCwsfvthN2UVJROTu_t8i: "Jumping.MP4" 1.8 s + "4 on floor extended.mp4",
+  joined at 1280x720 into clips/em02s01v.mp4, own sound, after the line). Mealtime: "Mugging and grabbing" (mugging and
+  grabbing from hands); teach line is "teach what you want your dog to do instead, like settling on a mat". Hands: no
+  shoes; manage = out of reach + baby gate when carrying in groceries (never leash or tether). Pulling: "shorter, calmer
+  walks" is GONE; NEW em02s04v plays "walking.MOV" (R+ folder, loose leash walking, vertical, tall frame [1250,240,570,710],
+  crop [0,285,1080,1350]). Close: "Build on a strong foundation, one without cracks from management slipping".
+  Clips and clips/src are gitignored: re-download from Drive with curl in a new container, then tools/clip_ends.py.
+  Script doc now "... (draft 2, Nov 24)", id 1gt8mSHvzARcBzf0ezK0eKvT-iogCJf0WhQfuy_8pOGE; draft 1 renamed superseded.
+- Round 3 (Nov 26, applied as draft 3, 8:00): NO separate video slides: em02s01v and em02s04v are gone. The dachshund clip
+  (clips/em02s01.mp4, trimmed to 11 s) plays MUTED in the door slide's picture spot from the Teach instead beat (clip
+  atBeat 3, box [1220,391,600,338]; the golden picture fades out); the loose leash clip (clips/em02s04.mp4) plays MUTED in a
+  tall frame at the right of the pulling slide from beat 1 (box [1340,300,480,600], crop [0,285,1080,1350]; no pulling
+  placeholder any more). Narration points at them ("like this little dachshund is learning", "the way this dog is doing").
+  NEW last slide em03s03 "Your assignment" (Tori asked): list the behaviors you don't want to continue and the situations
+  they happen in (be specific), then how to manage the environment temporarily so they can't be practiced while teaching
+  new ones; worksheet with three columns and one example row (Jumping on guests / At the front door, when guests arrive /
+  Baby gate up before the door opens); logo close moved here from em03s02. Narration Claude-written.
+  Script doc "... (draft 3, Nov 26)", id 1oc7R59tUnIifZGeek-XN7x-XqUINpMqDleV7g12X3uY; draft 2 renamed superseded.
+- Round 4 (Nov 26, draft 4): Tori chose a husky licking bread off a table for the mealtime slide instead of the Dalmatian
+  (`em_meal.jpg`, 1333x2000, whole at right, red ring on the grab); first chip and narration "Grabbing food off the table or
+  counter" (was counter surfing). Script doc "... (draft 4, Nov 26)", id 1fLRU8U132zs-BVIR_e2UW0wgU0fKNjS3ww6bqHy7PfQ; draft 3
+  renamed superseded.
+- Round 5 (Nov 26, draft 5): Tori's picture for jumping for things in hands, `em_hands.jpg` (1329x2000, a Malinois puppy
+  sitting and looking up at the person's hands): whole at right; at Teach instead, green gaze dots from the puppy to the
+  hands, a green ring on the sit and a "Four paws on the floor" tag. No narration change (script doc draft 4 still current).
+  Every picture is now in; no placeholders left.
+- Round 6 (Nov 26, draft 6): door slide has NO picture: the dachshund video fills the picture spot for the whole slide
+  (muted; box [1220,391,600,338], clip "at" 1.0): clips/em02s01.mp4 is built from clips/src: "Jumping.MP4" looped and slowed
+  to 0.8x until the Teach instead beat, then "4 on floor extended.mp4" (calm by the door, Tori giving treats) for the rest;
+  rebuild it with the beat times if the narration changes (A = beat 3 start minus 1.0 s, B = to narration end). Tags above
+  the frame: red "Practicing the jump", then green "Calm by the door: treats". Narration names the dachshund in beats 0
+  and 3. Loose leash clip trimmed to 0..11 s (the dog pulls ahead after 11.5 s; never show it). Barking slide: the AI
+  golden-at-the-window illustration is OUT (Tori: messy, unclear, weird); it now shows `mg_mistake5.jpg` (Tori's fluffy white
+  dog barking on leash, from Management: The Basics), red ring on the mouth. Don't use the abc_* illustrations in this video.
+  Script doc "... (draft 6, Nov 26)" (draft 4 renamed superseded; draft 5 had no doc change).
+- Round 7 (Nov 26, draft 7, no narration change): door clip = "Jumping.MP4" 3 times at 0.8x (6.7 s), then FROZEN on its last
+  frame until the Teach instead beat, then "4 on floor extended" (Tori: don't show the jump looping on and on). Rebuild:
+  freeze length = beat 3 start - 1.0 - 6.7. Loose leash clip starts later (clip "at" 16.4 s, near Teach instead) so the dog
+  is still walking when the narration ends (clip 0..11 s ends just after the last word; keep that relation if timing moves).
+- Final (Nov 26, Tori approved draft 7): sent the full 1080p master (out/Management-Everyday-Manners.mp4, 47 MB), the
+  script as .docx (pandoc from the draft 7 markdown) and a 1920x1080 thumbnail of the title slide (frame at 6 s). GoHighLevel
+  section files not made yet.
+- Course card (Dec 3, Tori asked, styled like the Dog Behavior Program card on GoHighLevel: dark charcoal, big condensed
+  stacked title, small CALLING ALL DOGS kicker, white logo + TORI GANINO + green BS, CDBC, CPDT-KA): out/Everyday-Manners-course-card.jpg
+  (1920x1080). Tori: keep the title and her photo modest in size (final: title 124 px, photo 610 px tall at 1280x720, with the line "Management for puppies and family dogs"
+  under the title; 104 px / 520 px left too much blank space); always
+  put her credentials after her name.
+  Source tools/course_card/card.html (Oswald from @fontsource, tori_cut.png = trainer_headshot.jpg with the background
+  removed by rembg isnet-general-use); render it with Playwright at 1280x720, deviceScaleFactor 1.5. Tori: don't reuse the
+  Tori-with-golden photo from the Dog Behavior Program card on other course cards.
+
+## Hand Target: Teaching Touch (general section; outline stage)
+
+- Tori (Dec 4): a section teaching the touch cue (dog bumps nose to a person's open palm). It's ONE general section used in
+  both Everyday Manners and Understanding Dog Behavior, so no course-specific framing. Treats are NEVER in the target hand;
+  marker = the marker for food to the mouth (Markers and Mechanics), treat delivered by the other hand. Tori has videos
+  (ask which go where). Tori asked for the OUTLINE ONLY first: no slide text, no narration, no slides until she approves.
+- Outline doc: folder "Hand Target: Teaching Touch (video)" (id 1W0fgNCdsdo0pcTcu7Ql2BJW5q00LlRLq), doc "Hand Target:
+  Teaching Touch: Outline (v1, Dec 4)", id 1Sn0_x22RTxIlOhjI5IbGpqTiatPxZlfWAmdLavbQViY: 16 slides (Welcome 2, Part 1 What
+  Touch Is and Why It Helps 3, Part 2 Teaching Touch 6, Part 3 When It Isn't Working 4, close with assignment).
+- Tori wants to edit the outline in Claude, not Drive: Claude Doc "Hand Target: Teaching Touch: Outline",
+  https://claude.ai/artifact/2iChoaekb8NPTkZTENzfuG (read it with the Claude Docs tools before writing narration; it
+  replaces the Drive outline as the source of truth).
+- Narration script draft 1 (Dec 4, all Claude-written from Tori's edited outline: 17 slides, video spots marked in italics, no
+  on-screen text yet): Claude Doc "Hand Target: Teaching Touch: Narration Script (draft 1)",
+  https://claude.ai/artifact/PQiL1LxxH3VzbWPe8mTbWR (Tori edits it there; it is the script source of truth).
+  Draft 2 (same doc, retitled): professional tone pass; NO "I'm Tori with Calling All Dogs" intro, because sections inside a
+  program don't repeat it (slide 1 opens "In this section, we'll teach your dog a hand target...").
+  Tori later restructured it (Dec 4): Part 3 = Sending Your Dog to Touch Someone Else (helper side by side, then space,
+  then real greetings); the When It Isn't Working part is gone (folded into Step 1: Slide 5 how, Slide 6 what you might
+  see); distance comes BEFORE the cue; 18 slides.
+- Clips: Tori shares videos as Proton Drive links (client-side encrypted; curl can't fetch them). Download with Playwright
+  (scratchpad proton3.js pattern: context serviceWorkers 'block', click Download, then the Download menu item, save the
+  download event). "Touch with Jeter.mp4" (77 s) in clips/src/touch/ (gitignored): Step 1 reps = 0:00 to 0:19.2 (six
+  touches; Jeter grabs for a treat he thinks is in the target hand, and Tori still marks it: the script says so on Slide 5).
+  Tori REJECTED the second cut (1:03.5 to end, Jeter lying down): Slide 6 has no video. Cuts in out/touch/.
+- More clips (Dec 4, Proton links, NOT downloaded yet; Tori said don't edit them, use them whole; links also sit in the doc):
+  s09 more than one touch 9YWAH9521C#MA24R79hs5KY; s10 back to your side after pulling on a walk PX9HXZX00M#Lxn9GOrjaL0c;
+  s12 (new, advanced) touch only on the word, not the hand BCNC0XAKZC#IuEPFGn0Ut0v; s13 send to touch the wall
+  DXABPQTS4R#vHlLJ5LJL4N0; s15 hand transfer, owner's hand over the other person's F5RJ2JBHSG#jMofMrGkZrRg; s16 sending to
+  a person with problem solving XG3480NE4R#i3XlHuWH3ucJ; s17 doggy daycare 1DP0YZN2FW#Mcht7P5qD2Nn (all
+  https://drive.proton.me/urls/<id>); s11 sustained touch: quick duration clip APVJ5819CG#XjjbYg17aZQW, then Fisher holding
+  while the hand moves 365YPDM8BR#j75LxuPsnJNy (he licks or fails twice in a row, the next rep is made easier, he succeeds).
+- Draft 1 build (Dec 5, NO voice, Tori asked): lesson `script/lesson-touch.json` (`LESSON=lesson-touch.json`), series
+  "Hand Target: Teaching Touch", cinematic, footerTab false, ids `th`: th00 (intro, plan with three Part cards), th01s01,
+  th02s01..s09 (+ th02s07b: holding the touch has two clips, so two slides), th03s01..s05 (s05 = key points + logo close).
+  Scene code `video/scenes/th.js` (clipSlide = rows at left + Tori's clip in the frame, played after the narration with its
+  own sound; stillSlide = rows + a still from her clips). Vertical clips (cue, multi, walk) sit in a tall frame
+  [1380,250,405,720]; walk is pillarboxed 16:9, crop [656,0,608,1080]. Timing is `--mode estimate` (150 wpm), assembled
+  with `--silent`. Clips copied to clips/<scene id>.mp4 from clips/src/touch (re-download from Proton in a new container).
+  Slide 4 (Before you start) was deleted by Tori in the doc; Slide 2 line 3 now "Finally, we'll send your dog to touch
+  someone else's hand." (Claude changed it in the doc: the old "common challenges" part no longer exists).
+- Draft 2 (Dec 5): th01s01 "What touch is" now plays four small muted clips side by side as each use is named (Tori asked,
+  "like the positive reinforcement presentation", which is not in this repo): lesson scene `"tiles"` (file in clips/, box,
+  poster, label, beat, from/to, crop), read by timing.py (tiles_info) and overlaid by assemble.py like in-frame clips.
+  Tiles: walk (guide/positions), wall (tricks), daycare 2..14 s (greet people), person 3..15 s (recall game).
+- Draft 3 (Dec 5): Tori's cloned ElevenLabs voice added (about 6,600 credits). Tori: the treat does NOT have to come only
+  from the other hand: Step 1 now says just "Deliver the treat to your dog's mouth" (doc, lesson and row changed). Keep the
+  rule that treats are not held in the target hand while it is presented.
+- Draft 4 (Dec 5): th01s01's clips were too small: now a 2 x 2 grid at right (545 x 307 each, numbered badges on the
+  frame corners) with the definition and four numbered use rows at left. Title slide (th00intro) photo was grainy: rendered
+  at --scale 2 and scaled down into build/segments (lanczos, crf 14), as for Management: The Basics; redo this after any
+  re-render of th00intro.
+- Draft 5 (Dec 5, Tori's notes): no "Step 1/2/3" in Part 2 titles: th02s01 "Teaching touch" (numbered 1 Mark, 2 Hand
+  away, 3 Treat to the mouth on screen), th02s02 "If your dog is having trouble", th02s03 "Adding distance", th02s04 "Adding
+  the cue". th03s01 (hello) now plays the daycare video (white lab; new narration beat) and the callout says "The person
+  they greet never gives the treat"; the Real greetings slide (old th03s04) is deleted. th03s03 has a new beat: too much
+  distance in the video, he makes mistakes because we're not setting him up to succeed, should have ended sooner. Close:
+  "an incredibly useful skill that can be used in many situations" + a vertical "Picture coming" placeholder at right.
+  CAPTIONS on every clip (Tori asked: clicks, marks and what she says): faster-whisper (pip; small.en, medium.en for walk,
+  person, Jeter, overlap, duration; transcripts in scratchpad only) -> `tools/clip_captions.py SRC WORDS.json OUT [--crop]`
+  burns them into clips/<scene id>.mp4 (Montserrat, dark band). "[click]" only where Whisper heard the clicker
+  (fisherhold); automatic click detection was unreliable, so other clips show speech only.
+- Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
+  hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
+  easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.
+
 ## Recordings (Tori's voice)
 
 - One file per slide, named by scene id: `Ch01s05.m4a` (case does not matter). A slide in pieces:

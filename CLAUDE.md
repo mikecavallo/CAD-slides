@@ -538,6 +538,9 @@ pipeline). This file records the state, decisions and working agreements from ea
 - Tori (Dec 5): from the next touch version on, ALSO publish each draft as an online page she can watch in Artifacts
   (web_parts.py + web_page.py into out/web/touch/, --kicker "Training section"; republish the same path to keep one URL).
   Draft 5 was sent in chat only.
+- Draft 6 (Dec 5): captions REMOVED from the clips (Tori: get rid of them; clips/<id>.mp4 are plain copies of clips/src/touch
+  again; tools/clip_captions.py stays for later). th01s01 tiles 500 x 281 at x 750 / 1320, number badges sit LEFT of each
+  frame so the playing clips never cover them. "Step by step" stays unhyphenated (adverb, not before a noun).
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

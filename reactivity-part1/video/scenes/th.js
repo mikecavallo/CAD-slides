@@ -82,8 +82,8 @@
       const fr = put(stage, K.el('div', 'tm-frame'), x - B, y - B, { width: w + 2 * B + 'px', height: h + 2 * B + 'px' });
       const scr = put(fr, K.el('div', 'scr'), B, B, { width: w + 'px', height: h + 'px' });
       const img = K.el('img'); img.src = '../assets/img/' + t.poster; img.style.objectFit = 'contain'; scr.style.background = '#2a2f26'; scr.appendChild(img);
-      // the number sits on the frame's corner, outside the clip, so it stays visible while the clip plays
-      const n = put(stage, K.el('div', 'th-num', String(i + 1)), x - 22, y - 22, { position: 'absolute', width: '46px', height: '46px', borderRadius: '50%',
+      // the number sits just left of the frame, clear of the clip, so the playing clip never covers it
+      const n = put(stage, K.el('div', 'th-num', String(i + 1)), x - B - 58, y - B, { position: 'absolute', width: '46px', height: '46px', borderRadius: '50%',
         background: 'var(--green)', color: '#fff', font: '700 24px/46px var(--font-body)', textAlign: 'center', boxShadow: '0 6px 14px rgba(40,60,20,0.25)', zIndex: 6 });
       tl.fromTo(fr, { opacity: 0, y: 30, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: 'power3.out' }, Math.max(0.3, t.at - 0.5));
       A.in(tl, n, Math.max(0.4, t.at - 0.2), 'pop', { dur: 0.4 });

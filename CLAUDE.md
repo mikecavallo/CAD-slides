@@ -521,6 +521,10 @@ pipeline). This file records the state, decisions and working agreements from ea
 - Draft 3 (Dec 5): Tori's cloned ElevenLabs voice added (about 6,600 credits). Tori: the treat does NOT have to come only
   from the other hand: Step 1 now says just "Deliver the treat to your dog's mouth" (doc, lesson and row changed). Keep the
   rule that treats are not held in the target hand while it is presented.
+- Draft 4 (Dec 5): th01s01's clips were too small: now a 2 x 2 grid at right (545 x 307 each, numbered badges on the
+  frame corners) with the definition and four numbered use rows at left. Title slide (th00intro) photo was grainy: rendered
+  at --scale 2 and scaled down into build/segments (lanczos, crf 14), as for Management: The Basics; redo this after any
+  re-render of th00intro.
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

@@ -66,21 +66,26 @@
     const { stage, tl } = ctx;
     TM.style(stage);
     TM.head(ctx, 'touch', 'What touch is');
-    const def = put(stage, K.el('div', 'tm-col'), 100, 300, { width: '1720px' });
-    const d = TM.row(def, 'hand', 'A *nose bump* to your open palm', { size: 40 });
+    // left: the definition, then one numbered row per use; right: a 2 x 2 grid of Tori's clips, each appearing (muted) as its use is named
+    const col = put(stage, K.el('div', 'tm-col'), 100, 300, { width: '540px', gap: '26px' });
+    const d = TM.row(col, 'hand', 'A *nose bump* to your open palm', { size: 34 });
     A.in(tl, d, at(ctx, 0, 'nose', 0.3), 'fadeRight', { dur: 0.6 });
-    const few = put(stage, K.el('div', 'th-few', 'Just a few uses'), 100, 440, { position: 'absolute', font: '700 26px/1 var(--font-body)', letterSpacing: '4px', textTransform: 'uppercase', color: 'var(--green-dark)' });
+    const few = K.el('div', 'th-few', 'Just a few uses');
+    Object.assign(few.style, { marginTop: '18px', font: '700 24px/1 var(--font-body)', letterSpacing: '4px', textTransform: 'uppercase', color: 'var(--green-dark)' });
+    col.appendChild(few);
     A.in(tl, few, at(ctx, 1, 'just a few', 0.2), 'fadeUp', { dur: 0.5 });
-    const ICON = ['move', 'sparkles', 'users', 'repeat'];
     (ctx.info.tiles || []).forEach((t, i) => {
+      const r = TM.row(col, null, t.label, { num: i + 1, size: 30 });
+      A.in(tl, r, Math.max(0.4, t.at - 0.3), 'fadeRight', { dur: 0.5 });
       const [x, y, w, h] = t.box, B = 8;
       const fr = put(stage, K.el('div', 'tm-frame'), x - B, y - B, { width: w + 2 * B + 'px', height: h + 2 * B + 'px' });
       const scr = put(fr, K.el('div', 'scr'), B, B, { width: w + 'px', height: h + 'px' });
       const img = K.el('img'); img.src = '../assets/img/' + t.poster; img.style.objectFit = 'contain'; scr.style.background = '#2a2f26'; scr.appendChild(img);
-      const lab = put(stage, K.el('div', 'tm-col'), x - B, y + h + B + 24, { width: w + 2 * B + 'px' });
-      const r = TM.row(lab, ICON[i], t.label, { size: 26 });
+      // the number sits on the frame's corner, outside the clip, so it stays visible while the clip plays
+      const n = put(stage, K.el('div', 'th-num', String(i + 1)), x - 22, y - 22, { position: 'absolute', width: '46px', height: '46px', borderRadius: '50%',
+        background: 'var(--green)', color: '#fff', font: '700 24px/46px var(--font-body)', textAlign: 'center', boxShadow: '0 6px 14px rgba(40,60,20,0.25)', zIndex: 6 });
       tl.fromTo(fr, { opacity: 0, y: 30, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: 'power3.out' }, Math.max(0.3, t.at - 0.5));
-      A.in(tl, r, Math.max(0.4, t.at - 0.3), 'fadeUp', { dur: 0.5 });
+      A.in(tl, n, Math.max(0.4, t.at - 0.2), 'pop', { dur: 0.4 });
     });
   });
 

@@ -174,7 +174,7 @@
    "scenes": [
     {
      "id": "th02s01",
-     "heading": "Step 1: Present your hand",
+     "heading": "Teaching touch",
      "visual_concept": "",
      "assets": [],
      "beats": [
@@ -224,7 +224,7 @@
     },
     {
      "id": "th02s02",
-     "heading": "Step 1: What you might see",
+     "heading": "If your dog is having trouble",
      "visual_concept": "",
      "assets": [],
      "beats": [
@@ -252,7 +252,7 @@
     },
     {
      "id": "th02s03",
-     "heading": "Step 2: Add a little distance",
+     "heading": "Adding distance",
      "visual_concept": "",
      "assets": [],
      "beats": [
@@ -275,7 +275,7 @@
     },
     {
      "id": "th02s04",
-     "heading": "Step 3: Add the cue",
+     "heading": "Adding the cue",
      "visual_concept": "",
      "assets": [],
      "beats": [
@@ -558,8 +558,25 @@
        "say": "One important rule: the person your dog greets never gives the treat. Your dog already finds that person exciting, and a treat only adds to the excitement. We want your dog to learn that the polite greeting and coming back to you is what pays off.",
        "show": "",
        "onscreen": "The person never gives the treat"
+      },
+      {
+       "say": "Here's what this looks like at doggy daycare. The dog we're working with in this video is the white lab. Watch for a quick touch to the person's hand, then right back, before the excitement builds up and turns into jumping.",
+       "show": "",
+       "onscreen": "The white lab: a quick touch, then back"
       }
-     ]
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_daycare.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
     },
     {
      "id": "th03s02",
@@ -621,6 +638,11 @@
        "say": "Every dog is different, so find what works best for yours. You'll see a lot of problem solving in this video.",
        "show": "",
        "onscreen": "Every dog is different"
+      },
+      {
+       "say": "You'll find that we're adding too much distance in this video, and that's why he's having trouble. He makes a lot of mistakes because we're not setting him up to be successful at this distance, and we should have ended the session sooner.",
+       "show": "",
+       "onscreen": "Too much distance: we should have ended sooner"
       }
      ],
      "clip": {
@@ -631,36 +653,6 @@
        518
       ],
       "poster": "th_post_person.jpg",
-      "at": 1.2,
-      "afterNarration": true,
-      "volume": 1.0
-     }
-    },
-    {
-     "id": "th03s04",
-     "heading": "Step 3: Real greetings",
-     "visual_concept": "",
-     "assets": [],
-     "beats": [
-      {
-       "say": "Once your dog understands the game, you can practice with real greetings.",
-       "show": "",
-       "onscreen": "Real greetings"
-      },
-      {
-       "say": "Here is a video of a dog practicing the send to touch game at daycare. It is a great way to interact with the person and encourage the dog back to you before they build up too much excitement and jump.",
-       "show": "",
-       "onscreen": "Back to you before the excitement builds"
-      }
-     ],
-     "clip": {
-      "box": [
-       900,
-       330,
-       920,
-       518
-      ],
-      "poster": "th_post_daycare.jpg",
       "at": 1.2,
       "afterNarration": true,
       "volume": 1.0
@@ -693,7 +685,7 @@
        "onscreen": "Then distance, then the cue"
       },
       {
-       "say": "With consistent practice, touch will become one of the most useful skills your dog knows.",
+       "say": "With consistent practice, touch becomes an incredibly useful skill that can be used in many situations.",
        "show": "",
        "onscreen": ""
       }

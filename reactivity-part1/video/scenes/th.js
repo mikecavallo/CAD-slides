@@ -11,7 +11,8 @@
     const { stage, tl } = ctx;
     const col = put(stage, K.el('div', 'tm-col'), 100, o.top ?? 300, { width: (o.w ?? 740) + 'px', gap: (o.gap ?? 30) + 'px' });
     const els = rows.map(([icon, html, beat, phrase, fb], i) => {
-      const n = TM.row(col, icon, html, { size: o.size ?? 31, num: o.nums ? i + 1 : undefined });
+      const num = typeof icon === 'number' ? icon : (o.nums ? i + 1 : undefined);
+      const n = TM.row(col, typeof icon === 'number' ? null : icon, html, { size: o.size ?? 31, num });
       A.in(tl, n, at(ctx, beat, phrase || '', fb ?? 0.15), 'fadeRight', { dur: 0.6 });
       return n;
     });
@@ -90,30 +91,31 @@
   });
 
   // ---------------------------------------------------------------- Part 2
-  clipSlide('th02s01', 'Step 1: Present your hand', [
+  clipSlide('th02s01', 'Teaching touch', [
     ['hand', 'Palm flat, *a few inches* away', 0, 'palm', 0.2],
     ['pause', 'Hold still: *your dog comes to you*', 1, 'hold your hand still', 0.2],
-    ['circle-dot', 'Mark the *instant of contact*', 2, 'mark the moment', 0.3],
-    ['cookie', 'Hand away, treat *to the mouth*', 3, 'mouth', 0.3],
-    ['timer', 'Out *briefly*, then reset', 4, 'briefly', 0.3],
+    [1, 'Mark the *instant of contact*', 2, 'mark the moment', 0.3],
+    [2, 'Take your hand *away*', 3, 'take your target', 0.2],
+    [3, 'Treat *to the mouth*', 3, 'deliver', 0.3],
+    ['timer', 'Out *briefly*, then present it again', 4, 'briefly', 0.3],
     ['smile', 'Grabbing for a treat is *normal*', 5, 'grab', 0.3],
-  ], { gap: 22, size: 29 });
+  ], { gap: 16, size: 28 });
 
-  stillSlide('th02s02', 'Step 1: What you might see', [
+  stillSlide('th02s02', 'If your dog is having trouble', [
     ['search', 'No touch? *Closer*, mark any interaction', 0, 'make it easier', 0.2],
     ['rotate-cw', 'Pawing or confused? *Turn your hand*', 1, 'paws', 0.2],
     ['droplet', 'Licking? *Mark earlier*', 2, 'licks', 0.3],
     ['check-check', 'Practice until it’s *immediate*', 3, 'immediately', 0.3],
   ], { src: 'th_still_jeter.jpg', nat: [1280, 720] });
 
-  stillSlide('th02s03', 'Step 2: Add a little distance', [
+  stillSlide('th02s03', 'Adding distance', [
     ['arrow-right-left', 'Distance *before* the cue', 0, 'before', 0.3],
     ['footprints', 'A step or two *to reach it*', 1, 'step or two', 0.3],
     ['trending-up', 'Build it *gradually*', 2, 'gradually', 0.3],
     ['undo-2', 'Hesitates? *A little closer*', 2, 'hesitates', 0.3],
   ], { src: 'th_still_distance.jpg', nat: [1280, 720] });
 
-  clipSlide('th02s04', 'Step 3: Add the cue', [
+  clipSlide('th02s04', 'Adding the cue', [
     ['message-circle', 'Say *“Touch”*', 0, 'touch', 0.4],
     ['pause', 'Pause, *then* present your hand', 0, 'pause', 0.4],
     ['split', 'Two *separate* actions', 1, 'separate', 0.3],
@@ -160,21 +162,19 @@
   ]);
 
   // ---------------------------------------------------------------- Part 3
-  stillSlide('th03s01', 'Touch to say hello', [
+  clipSlide('th03s01', 'Touch to say hello', [
     ['hand', 'Touch *someone else’s hand*', 0, 'another person', 0.3],
     ['undo-2', 'Then *back to you* for the treat', 1, 'comes back', 0.3],
     ['paw-print', 'Four paws *on the floor*', 1, 'four paws', 0.3],
     ['timer', 'Brief *on purpose*: less excitement', 2, 'on purpose', 0.3],
-  ], STILL.daycare, {
-    after(ctx, { r }) {
-      // the rule, as a callout under the rows
-      const { stage, tl } = ctx;
-      MG.css(stage);
-      const c = MG.callout(stage, 'The person you greet *never gives the treat*.', { x: 100, y: 0, w: 1820 - 820 - 190, size: 32 });
-      c.style.top = (r.col.offsetTop + r.col.offsetHeight + 40) + 'px';
-      tl.fromTo(c, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.8, ease: 'power3.out' }, at(ctx, 3, 'never gives', 0.3));
-    },
-  });
+    ['eye', 'In the video: *the white lab*', 4, 'white lab', 0.3],
+  ], { size: 28, gap: 18, after(ctx, { r }) {
+    const { stage, tl } = ctx;
+    MG.css(stage);
+    const c = MG.callout(stage, 'The person they greet *never gives the treat*.', { x: 100, y: 0, w: 740, size: 28 });
+    c.style.top = (r.col.offsetTop + r.col.offsetHeight + 30) + 'px';
+    tl.fromTo(c, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.8, ease: 'power3.out' }, at(ctx, 3, 'never gives', 0.3));
+  } });
 
   clipSlide('th03s02', 'Step 1: Start close', [
     ['flame', 'Warm up with *your own hand*', 0, 'warming up', 0.3],
@@ -188,13 +188,9 @@
     ['undo-2', 'Back to you *for the treat*', 1, 'return', 0.3],
     ['hand', 'Their hand *appears on cue*', 2, 'wait until', 0.3],
     ['puzzle', 'Every dog is different: *problem solve*', 3, 'different', 0.3],
-  ]);
+    ['triangle-alert', 'Here, too much distance: *we should have ended sooner*', 4, 'too much distance', 0.3],
+  ], { size: 28, gap: 20 });
 
-  clipSlide('th03s04', 'Step 3: Real greetings', [
-    ['party-popper', 'Practice *real greetings*', 0, 'real greetings', 0.3],
-    ['building-2', 'The send to touch game *at daycare*', 1, 'daycare', 0.3],
-    ['undo-2', 'Back to you *before the excitement builds*', 1, 'back to you', 0.3],
-  ]);
 
   // ---------------------------------------------------------------- close
   registerScene('th03s05', ctx => {
@@ -204,8 +200,13 @@
     const r = rowsCol(ctx, [
       ['hand', 'Touch: *a nose bump* to your open palm', 0, 'nose bump', 0.3],
       ['circle-dot', 'Mark the contact, *treat to the mouth*', 1, 'mark', 0.2],
-    ], { w: 1720, top: 300, size: 34 });
-    const ws = put(stage, K.el('div', 'tm-col'), 100, 0, { width: '1720px', gap: '22px' });
+    ], { w: 1080, top: 300, size: 34 });
+    const ws = put(stage, K.el('div', 'tm-col'), 100, 0, { width: '1080px', gap: '22px' });
+    // a tall placeholder at right until Tori's picture arrives
+    const hold = put(stage, K.el('div'), 1340, 290, { position: 'absolute', width: '480px', height: '660px', boxSizing: 'border-box', borderRadius: '22px', border: '4px dashed #c9dcb4', background: 'var(--green-mist)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '16px' });
+    hold.innerHTML = K.icon('image').outerHTML + '<div style="font:700 24px/1 var(--font-body);letter-spacing:4px;text-transform:uppercase;color:#8fb86a">Picture coming</div>';
+    Object.assign(hold.querySelector('svg').style, { width: '84px', height: '84px', color: '#a9c98a', strokeWidth: 1.8 });
+    tl.fromTo(hold, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out' }, 0.35);
     ws.style.top = (r.col.offsetTop + r.col.offsetHeight + 60) + 'px';
     const lab = K.el('div', 'th-asg', 'Your assignment');
     Object.assign(lab.style, { font: '700 26px/1 var(--font-body)', letterSpacing: '4px', textTransform: 'uppercase', color: 'var(--green-dark)' });
@@ -215,6 +216,6 @@
       const n = TM.row(ws, null, h, { num: i + 1, size: 34 });
       A.in(tl, n, at(ctx, b, p, 0.3), 'fadeRight', { dur: 0.6 });
     });
-    SKIT.logoClose(ctx, end(4) + 0.8, [...hd.all, r.col, ws]);
+    SKIT.logoClose(ctx, end(4) + 0.8, [...hd.all, r.col, ws, hold]);
   });
 })();

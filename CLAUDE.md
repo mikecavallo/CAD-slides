@@ -525,6 +525,16 @@ pipeline). This file records the state, decisions and working agreements from ea
   frame corners) with the definition and four numbered use rows at left. Title slide (th00intro) photo was grainy: rendered
   at --scale 2 and scaled down into build/segments (lanczos, crf 14), as for Management: The Basics; redo this after any
   re-render of th00intro.
+- Draft 5 (Dec 5, Tori's notes): no "Step 1/2/3" in Part 2 titles: th02s01 "Teaching touch" (numbered 1 Mark, 2 Hand
+  away, 3 Treat to the mouth on screen), th02s02 "If your dog is having trouble", th02s03 "Adding distance", th02s04 "Adding
+  the cue". th03s01 (hello) now plays the daycare video (white lab; new narration beat) and the callout says "The person
+  they greet never gives the treat"; the Real greetings slide (old th03s04) is deleted. th03s03 has a new beat: too much
+  distance in the video, he makes mistakes because we're not setting him up to succeed, should have ended sooner. Close:
+  "an incredibly useful skill that can be used in many situations" + a vertical "Picture coming" placeholder at right.
+  CAPTIONS on every clip (Tori asked: clicks, marks and what she says): faster-whisper (pip; small.en, medium.en for walk,
+  person, Jeter, overlap, duration; transcripts in scratchpad only) -> `tools/clip_captions.py SRC WORDS.json OUT [--crop]`
+  burns them into clips/<scene id>.mp4 (Montserrat, dark band). "[click]" only where Whisper heard the clicker
+  (fisherhold); automatic click detection was unreliable, so other clips show speech only.
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

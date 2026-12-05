@@ -59,7 +59,8 @@
     { ...SKIT.PLAN.why, lab: 'Part 1', icon: 'hand', text: 'What touch is, and *why it helps*' },
     { ...SKIT.PLAN.gain, lab: 'Part 2', icon: 'graduation-cap', text: 'Teaching it, *step by step*' },
     { ...SKIT.PLAN.how, lab: 'Part 3', icon: 'users', text: 'Touching *someone else’s hand*' },
-  ], [[], [], []]));
+    { ...SKIT.PLAN.gain, lab: 'Part 4', icon: 'star', text: 'Advanced skills, *rarely needed*' },
+  ], [[], [], [], []]));
 
   // ---------------------------------------------------------------- Part 1
   // what touch is: the definition, then four small clips side by side, each appearing (and playing, muted) as its use is named

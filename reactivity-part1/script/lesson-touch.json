@@ -48,9 +48,14 @@
        "onscreen": "Teaching it step by step"
       },
       {
-       "say": "Finally, we'll send your dog to touch someone else's hand.",
+       "say": "Then, we'll send your dog to touch someone else's hand.",
        "show": "",
        "onscreen": "Touching someone else's hand"
+      },
+      {
+       "say": "Finally, we'll cover two advanced skills that you may rarely need.",
+       "show": "",
+       "onscreen": "Advanced skills"
       }
      ]
     }
@@ -385,116 +390,6 @@
      }
     },
     {
-     "id": "th02s07",
-     "heading": "Holding the touch",
-     "visual_concept": "",
-     "assets": [],
-     "beats": [
-      {
-       "say": "Holding the touch is an intermediate concept that you might not need. But I will quickly cover it.",
-       "show": "",
-       "onscreen": "Intermediate: optional"
-      },
-      {
-       "say": "Wait a fraction of a second longer before you mark, so your dog's nose stays in contact briefly.",
-       "show": "",
-       "onscreen": "Wait a little longer to mark"
-      },
-      {
-       "say": "Increase the duration gradually, in small steps.",
-       "show": "",
-       "onscreen": "Build duration slowly"
-      }
-     ],
-     "clip": {
-      "box": [
-       900,
-       330,
-       920,
-       518
-      ],
-      "poster": "th_post_duration.jpg",
-      "at": 1.2,
-      "afterNarration": true,
-      "volume": 1.0
-     }
-    },
-    {
-     "id": "th02s07b",
-     "heading": "Holding the touch",
-     "visual_concept": "",
-     "assets": [],
-     "beats": [
-      {
-       "say": "As your dog gets better at it, you can move your hand slightly while they keep their nose on it.",
-       "show": "",
-       "onscreen": "Move your hand slightly"
-      },
-      {
-       "say": "In this video, Fisher holds his nose on my hand while I move it slightly. When he licks my hand, or doesn't hold the touch twice in a row, I make the next repetition easier, and you'll see him do it successfully.",
-       "show": "",
-       "onscreen": "Two misses? Make it easier"
-      }
-     ],
-     "clip": {
-      "box": [
-       900,
-       330,
-       920,
-       518
-      ],
-      "poster": "th_post_fisher.jpg",
-      "at": 1.2,
-      "afterNarration": true,
-      "volume": 1.0
-     }
-    },
-    {
-     "id": "th02s08",
-     "heading": "Responding to the word alone",
-     "visual_concept": "",
-     "assets": [],
-     "beats": [
-      {
-       "say": "This next step is more advanced. You can teach your dog to touch only when they hear the cue, not just when they see your hand.",
-       "show": "",
-       "onscreen": "Advanced: the word, not the hand"
-      },
-      {
-       "say": "To practice, present your hand as if you're asking for a touch, but cue a different behavior your dog already knows, like sit.",
-       "show": "",
-       "onscreen": "Hand out, cue “Sit”"
-      },
-      {
-       "say": "If your dog sits, mark and treat. If they touch your hand instead, don't mark. Simply reset, and try again.",
-       "show": "",
-       "onscreen": "Sits: mark. Touches: reset"
-      },
-      {
-       "say": "Mix these in with regular touch repetitions, so your dog has to listen for the word.",
-       "show": "",
-       "onscreen": "Mix them in"
-      },
-      {
-       "say": "Over time, your dog learns that the word, not the hand, tells them what to do.",
-       "show": "",
-       "onscreen": "The word tells them"
-      }
-     ],
-     "clip": {
-      "box": [
-       900,
-       330,
-       920,
-       518
-      ],
-      "poster": "th_post_word.jpg",
-      "at": 1.2,
-      "afterNarration": true,
-      "volume": 1.0
-     }
-    },
-    {
      "id": "th02s09",
      "heading": "Touching an object",
      "visual_concept": "",
@@ -653,6 +548,125 @@
        518
       ],
       "poster": "th_post_person.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "th04",
+   "num": 4,
+   "kicker": "Part",
+   "title": "Advanced Touch Skills",
+   "slide_refs": [],
+   "scenes": [
+    {
+     "id": "th02s07",
+     "heading": "Holding the touch",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "Holding the touch is an intermediate concept that you might not need. But I will quickly cover it.",
+       "show": "",
+       "onscreen": "Intermediate: optional"
+      },
+      {
+       "say": "Wait a fraction of a second longer before you mark, so your dog's nose stays in contact briefly.",
+       "show": "",
+       "onscreen": "Wait a little longer to mark"
+      },
+      {
+       "say": "Increase the duration gradually, in small steps.",
+       "show": "",
+       "onscreen": "Build duration slowly"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_duration.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th02s07b",
+     "heading": "Holding the touch",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "As your dog gets better at it, you can move your hand slightly while they keep their nose on it.",
+       "show": "",
+       "onscreen": "Move your hand slightly"
+      },
+      {
+       "say": "In this video, Fisher holds his nose on my hand while I move it slightly. When he licks my hand, or doesn't hold the touch twice in a row, I make the next repetition easier, and you'll see him do it successfully.",
+       "show": "",
+       "onscreen": "Two misses? Make it easier"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_fisher.jpg",
+      "at": 1.2,
+      "afterNarration": true,
+      "volume": 1.0
+     }
+    },
+    {
+     "id": "th02s08",
+     "heading": "Responding to the word alone",
+     "visual_concept": "",
+     "assets": [],
+     "beats": [
+      {
+       "say": "This next step is more advanced. You can teach your dog to touch only when they hear the cue, not just when they see your hand.",
+       "show": "",
+       "onscreen": "Advanced: the word, not the hand"
+      },
+      {
+       "say": "To practice, present your hand as if you're asking for a touch, but cue a different behavior your dog already knows, like sit.",
+       "show": "",
+       "onscreen": "Hand out, cue “Sit”"
+      },
+      {
+       "say": "If your dog sits, mark and treat. If they touch your hand instead, don't mark. Simply reset, and try again.",
+       "show": "",
+       "onscreen": "Sits: mark. Touches: reset"
+      },
+      {
+       "say": "Mix these in with regular touch repetitions, so your dog has to listen for the word.",
+       "show": "",
+       "onscreen": "Mix them in"
+      },
+      {
+       "say": "Over time, your dog learns that the word, not the hand, tells them what to do.",
+       "show": "",
+       "onscreen": "The word tells them"
+      }
+     ],
+     "clip": {
+      "box": [
+       900,
+       330,
+       920,
+       518
+      ],
+      "poster": "th_post_word.jpg",
       "at": 1.2,
       "afterNarration": true,
       "volume": 1.0

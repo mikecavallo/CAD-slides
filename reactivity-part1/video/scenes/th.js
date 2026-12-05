@@ -89,7 +89,7 @@
     ['hand', 'Palm flat, *a few inches* away', 0, 'palm', 0.2],
     ['pause', 'Hold still: *your dog comes to you*', 1, 'hold your hand still', 0.2],
     ['circle-dot', 'Mark the *instant of contact*', 2, 'mark the moment', 0.3],
-    ['cookie', 'Hand away, treat from the *other hand*', 3, 'other hand', 0.3],
+    ['cookie', 'Hand away, treat *to the mouth*', 3, 'mouth', 0.3],
     ['timer', 'Out *briefly*, then reset', 4, 'briefly', 0.3],
     ['smile', 'Grabbing for a treat is *normal*', 5, 'grab', 0.3],
   ], { gap: 22, size: 29 });

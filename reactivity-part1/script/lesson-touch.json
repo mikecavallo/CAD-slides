@@ -194,9 +194,9 @@
        "onscreen": "Mark the instant of contact"
       },
       {
-       "say": "Take your target hand away. Deliver the treat to your dog's mouth with your other hand. Then present your hand again for the next repetition.",
+       "say": "Take your target hand away. Deliver the treat to your dog's mouth. Then present your hand again for the next repetition.",
        "show": "",
-       "onscreen": "Hand away, treat from the other hand"
+       "onscreen": "Hand away, treat to the mouth"
       },
       {
        "say": "Keep your hand out only briefly. If your dog doesn't touch it within a few seconds, take it away and present it again.",

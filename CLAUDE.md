@@ -518,6 +518,9 @@ pipeline). This file records the state, decisions and working agreements from ea
   "like the positive reinforcement presentation", which is not in this repo): lesson scene `"tiles"` (file in clips/, box,
   poster, label, beat, from/to, crop), read by timing.py (tiles_info) and overlaid by assemble.py like in-frame clips.
   Tiles: walk (guide/positions), wall (tricks), daycare 2..14 s (greet people), person 3..15 s (recall game).
+- Draft 3 (Dec 5): Tori's cloned ElevenLabs voice added (about 6,600 credits). Tori: the treat does NOT have to come only
+  from the other hand: Step 1 now says just "Deliver the treat to your dog's mouth" (doc, lesson and row changed). Keep the
+  rule that treats are not held in the target hand while it is presented.
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

@@ -544,7 +544,8 @@ pipeline). This file records the state, decisions and working agreements from ea
   frame so the playing clips never cover them. "Step by step" stays unhyphenated (adverb, not before a noun).
 - Draft 7 (Dec 5): Holding the touch (th02s07, th02s07b) and Responding to the word alone (th02s08) moved to a NEW Part 4
   "Advanced Touch Skills" (th04; Tori: rarely used), which also holds the close (th03s05). Plan slide has four Part cards
-  and a new beat "Finally, we'll cover two advanced skills that you may rarely need." (Part 3 beat now starts "Then,").
+  and a new beat "Finally, we'll cover two advanced skills." (Tori: do NOT say they are rarely needed; card "Two advanced
+  skills"). Part 3 beat now starts "Then,".
   Doc restructured the same way (slides renumbered: object 11, hello 12, start close 13, distance 14, holding 15, word 16).
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with

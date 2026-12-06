@@ -153,18 +153,18 @@
        "to": 14
       },
       {
-       "file": "th_tile_person.mp4",
-       "poster": "th_tile_person.jpg",
+       "file": "th_tile_recall.mp4",
+       "poster": "th_tile_recall.jpg",
        "label": "A great recall game",
        "beat": 5,
-       "from": 3,
+       "from": 0,
        "box": [
         1320,
         621,
         500,
         281
        ],
-       "to": 15
+       "to": 12
       }
      ]
     }

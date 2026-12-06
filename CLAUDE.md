@@ -517,7 +517,8 @@ pipeline). This file records the state, decisions and working agreements from ea
 - Draft 2 (Dec 5): th01s01 "What touch is" now plays four small muted clips side by side as each use is named (Tori asked,
   "like the positive reinforcement presentation", which is not in this repo): lesson scene `"tiles"` (file in clips/, box,
   poster, label, beat, from/to, crop), read by timing.py (tiles_info) and overlaid by assemble.py like in-frame clips.
-  Tiles: walk (guide/positions), wall (tricks), daycare 2..14 s (greet people), person 3..15 s (recall game).
+  Tiles: walk (guide/positions), wall (tricks), daycare 2..14 s (greet people), recall game = Tori's "touch recall Ziggy"
+  (Proton G9PMJX9HJR#87xDNXXgjYbt, 720x960, first 12 s; replaced the person clip in draft 9).
 - Draft 3 (Dec 5): Tori's cloned ElevenLabs voice added (about 6,600 credits). Tori: the treat does NOT have to come only
   from the other hand: Step 1 now says just "Deliver the treat to your dog's mouth" (doc, lesson and row changed). Keep the
   rule that treats are not held in the target hand while it is presented.

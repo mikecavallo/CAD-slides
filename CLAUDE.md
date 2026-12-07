@@ -555,6 +555,7 @@ pipeline). This file records the state, decisions and working agreements from ea
   tts_elevenlabs.py and timing.py; other lessons keep the defaults 0.45 / 0.3 / 1.6). th02s06 Using it in real life now plays
   the Ziggy recall (first 12 s) THEN the walk clip, joined into clips/th02s06.mp4 at 608x1080 (no crop key any more).
 - Draft 11 (Dec 7): tall clips (th02s04, s05, s06) moved to box [1150,250,405,720] (x 960 left too much white space at the right). th02s03 Adding distance still is now a frame of the golden stepping toward the presented hand (wordonly.mp4 at 10.3 s, assets/img/th_still_distance.jpg). Social preview of the What touch is slide: out/Teaching-Touch-What-Touch-Is-preview.mp4 (cut from the full video at th01s01).
+- GoHighLevel delivery (Dec 7, draft 11 = final): master out/Hand-Target-Teaching-Touch.mp4 (with chapters), one video per section in out/sections-1080p-touch/ (Touch-00-Welcome 0:29, -01-What-Touch-Is-and-Why-It-Helps 0:39, -02-Teaching-Touch 5:05, -03-Sending-Your-Dog-to-Touch-Someone-Else 4:12, -04-Advanced-Touch-Skills 3:22; x264 slow crf 16, aac 192k), cards = each section's frame at 2.4 s (1280x720) plus GoHighLevel-Touch-text.md in out/course-assets-touch/.
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

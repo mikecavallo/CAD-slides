@@ -125,13 +125,13 @@ def label_png(text, scale, out):
 def overlay_clips(video, segs, scale=1):
     """Video slides: play the trainer's own clips inside each slide's frame (box in 1920 x 1080 stage px).
     A clip starts at the slide's clip time, fades in and out, and holds its last frame if the slide outlasts it."""
-    items = [s for s in segs if (s.get("clip") or {}).get("file")]
+    items = [(s, s["clip"]) for s in segs if (s.get("clip") or {}).get("file")]
+    items += [(s, t) for s in segs for t in s.get("tiles", []) if t.get("file")]  # small side-by-side clips, muted
     if not items:
         return video
     inputs, chains, last = [], [], "[0:v]"
     nin = 1  # the next ffmpeg input index (0 is the slides)
-    for k, s in enumerate(items):
-        c = s["clip"]
+    for k, (s, c) in enumerate(items):
         if c.get("full"):
             # full screen: the trainer's clip fills the frame (a soft blurred copy fills any bars), plays with its own
             # sound, a small branded label names what to watch, and it fades in from the slide and back out to it

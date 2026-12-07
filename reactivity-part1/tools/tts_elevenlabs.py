@@ -135,6 +135,10 @@ def main():
         return
 
     script = load_script()
+    # a lesson may ask for longer breaths: series "pauseBeat" (between beats) and "leadIn" (before a slide's first word)
+    global LEAD_IN, PAUSE_BEAT
+    LEAD_IN = script.get("series", {}).get("leadIn", LEAD_IN)
+    PAUSE_BEAT = script.get("series", {}).get("pauseBeat", PAUSE_BEAT)
     only = set(args.only.split(",")) if args.only else None
     settings = {"stability": args.stability, "similarity_boost": args.similarity, "style": args.style,
                 "use_speaker_boost": True, "speed": args.speed}

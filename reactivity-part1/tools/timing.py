@@ -51,12 +51,34 @@ def clip_info(sc, beats=()):
     return info
 
 
+def tiles_info(sc, beats):
+    """Small muted clips side by side on one slide ("tiles" in the lesson): each appears when its beat starts and plays in
+    its box; the file is clips/<file>, trimmed by from / to. A tile whose file is missing shows only its poster."""
+    out = []
+    for t in sc.get("tiles", []):
+        b = t.get("beat", 0)
+        at = beats[b]["t"] + t.get("delay", 0.2) if b < len(beats) else 1.0
+        info = {k: t[k] for k in ("box", "poster", "label", "crop") if k in t}
+        info["at"] = round(at, 3)
+        f = ROOT / "clips" / t["file"]
+        if f.exists():
+            a = t.get("from", 0.0)
+            e = t.get("to") or media_dur(f)
+            info.update({"file": str(f.relative_to(ROOT)), "from": a, "len": round(max(0.1, e - a), 3)})
+        out.append(info)
+    return out
+
+
 def scene_seg(ch, sc, start, dur, beats, audio):
     seg = {
         "id": sc["id"], "kind": "scene", "chapter": ch["id"], "chapterNum": ch.get("num", chapter_num(ch["id"])),
         "chapterTitle": ch["title"], "heading": sc.get("heading", ""), "start": start, "dur": frames(dur),
         "beats": beats, "audio": audio,
     }
+    tiles = tiles_info(sc, beats)
+    if tiles:
+        seg["tiles"] = tiles
+        seg["dur"] = frames(max(seg["dur"], max(t["at"] for t in tiles) + 4.0))
     clip = clip_info(sc, beats)
     if clip:
         seg["clip"] = clip
@@ -130,7 +152,7 @@ def build_narration(script, align):
                 beats.append({"t": round(max(0.05, r["start"] - s0 - 0.12), 3), "end": round(r["end"] - s0, 3), "say": spoken(b["say"]), "onscreen": b.get("onscreen", ""),
                               "words": [{"w": w["w"], "t": round(w["t"] - s0, 3), "e": round(w["e"] - s0, 3)} for w in r.get("words", [])]})
             audio = [{"file": rec["file"], "at": round(t, 4), "from": round(s0, 4), "dur": round(s1 - s0, 4)}]
-            hold = max(0.0, HOLD - (s1 - lasts[k]))  # top up only when her own pause is shorter than HOLD
+            hold = max(0.0, script.get("series", {}).get("hold", HOLD) - (s1 - lasts[k]))  # top up only when her own pause is shorter than HOLD (a lesson may set series "hold")
             seg = scene_seg(ch, sc, t, frames(s1 - s0 + hold), beats, audio)
             segs.append(seg)
             t += seg["dur"]

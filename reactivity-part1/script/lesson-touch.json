@@ -7,7 +7,10 @@
    "Teaching Touch"
   ],
   "motion": "cinematic",
-  "footerTab": false
+  "footerTab": false,
+  "pauseBeat": 1.0,
+  "leadIn": 0.8,
+  "hold": 2.6
  },
  "notes": "General section (used in Everyday Manners and Understanding Dog Behavior). Script source of truth: Claude Doc https://claude.ai/artifact/PQiL1LxxH3VzbWPe8mTbWR. Build with LESSON=lesson-touch.json.",
  "tail": 4.0,
@@ -302,7 +305,7 @@
      ],
      "clip": {
       "box": [
-       1380,
+       960,
        250,
        405,
        720
@@ -337,7 +340,7 @@
      ],
      "clip": {
       "box": [
-       1380,
+       960,
        250,
        405,
        720
@@ -372,7 +375,7 @@
      ],
      "clip": {
       "box": [
-       1380,
+       960,
        250,
        405,
        720
@@ -380,13 +383,7 @@
       "poster": "th_post_walk.jpg",
       "at": 1.2,
       "afterNarration": true,
-      "volume": 1.0,
-      "crop": [
-       656,
-       0,
-       608,
-       1080
-      ]
+      "volume": 1.0
      }
     },
     {

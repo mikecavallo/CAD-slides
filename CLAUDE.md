@@ -548,6 +548,11 @@ pipeline). This file records the state, decisions and working agreements from ea
   and a new beat "Finally, we'll cover two advanced skills." (Tori: do NOT say they are rarely needed; card "Two advanced
   skills"). Part 3 beat now starts "Then,".
   Doc restructured the same way (slides renumbered: object 11, hello 12, start close 13, distance 14, holding 15, word 16).
+- Draft 10 (Dec 7): tall clips (th02s04 cue, th02s05 multi, th02s06 real life) moved left to box [960,250,405,720] (Tori:
+  too much white space between the words and the video). More breathing room (Tori: talking too fast): lesson series
+  "pauseBeat" 1.0 s between beats, "leadIn" 0.8 s, "hold" 2.6 s at the end of each slide (new optional series keys read by
+  tts_elevenlabs.py and timing.py; other lessons keep the defaults 0.45 / 0.3 / 1.6). th02s06 Using it in real life now plays
+  the Ziggy recall (first 12 s) THEN the walk clip, joined into clips/th02s06.mp4 at 608x1080 (no crop key any more).
 - Tori's rule for sending to a person: the person NEVER gives the treat (it adds to their excitement); start close, owner's
   hand can overlap theirs, mark, then handler and dog move away and the handler treats away from the person; warm up with
   easy touches to the handler's hand first; the person can keep their hand down until the owner cues touch.

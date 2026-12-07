@@ -201,12 +201,11 @@
     const r = rowsCol(ctx, [
       ['hand', 'Touch: *a nose bump* to your open palm', 0, 'nose bump', 0.3],
       ['circle-dot', 'Mark the contact, *treat to the mouth*', 1, 'mark', 0.2],
-    ], { w: 1080, top: 300, size: 34 });
-    const ws = put(stage, K.el('div', 'tm-col'), 100, 0, { width: '1080px', gap: '22px' });
-    // a tall placeholder at right until Tori's picture arrives
-    const hold = put(stage, K.el('div'), 1340, 290, { position: 'absolute', width: '480px', height: '660px', boxSizing: 'border-box', borderRadius: '22px', border: '4px dashed #c9dcb4', background: 'var(--green-mist)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '16px' });
-    hold.innerHTML = K.icon('image').outerHTML + '<div style="font:700 24px/1 var(--font-body);letter-spacing:4px;text-transform:uppercase;color:#8fb86a">Picture coming</div>';
-    Object.assign(hold.querySelector('svg').style, { width: '84px', height: '84px', color: '#a9c98a', strokeWidth: 1.8 });
+    ], { w: 920, top: 300, size: 34 });
+    const ws = put(stage, K.el('div', 'tm-col'), 100, 0, { width: '920px', gap: '22px' });
+    // Tori's photo of a dog touching a hand, shown whole at right
+    const ph = TM.pic(stage, 'th_close_touch.jpg', { x: 1100, y: 330, w: 720, h: 480, nat: [2000, 1333], radius: 22 });
+    const hold = ph.wrap;
     tl.fromTo(hold, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out' }, 0.35);
     ws.style.top = (r.col.offsetTop + r.col.offsetHeight + 60) + 'px';
     const lab = K.el('div', 'th-asg', 'Your assignment');

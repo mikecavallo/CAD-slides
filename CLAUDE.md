@@ -531,7 +531,8 @@ pipeline). This file records the state, decisions and working agreements from ea
   the cue". th03s01 (hello) now plays the daycare video (white lab; new narration beat) and the callout says "The person
   they greet never gives the treat"; the Real greetings slide (old th03s04) is deleted. th03s03 has a new beat: too much
   distance in the video, he makes mistakes because we're not setting him up to succeed, should have ended sooner. Close:
-  "an incredibly useful skill that can be used in many situations" + a vertical "Picture coming" placeholder at right.
+  "an incredibly useful skill that can be used in many situations". Close picture (Dec 7): Tori's photo of a Weimaraner
+  touching a hand in autumn leaves, assets/img/th_close_touch.jpg (2000x1333), shown whole at right (720x480); rows 920 wide.
   CAPTIONS on every clip (Tori asked: clicks, marks and what she says): faster-whisper (pip; small.en, medium.en for walk,
   person, Jeter, overlap, duration; transcripts in scratchpad only) -> `tools/clip_captions.py SRC WORDS.json OUT [--crop]`
   burns them into clips/<scene id>.mp4 (Montserrat, dark band). "[click]" only where Whisper heard the clicker
